@@ -1,0 +1,564 @@
+/* ============================================
+   BRICK #2 - COMPLETE CSS 
+   For: Joi Williams | Quantitative Analyst
+   Colors: Navy (#0f1a2f) | Gold (#d4a843) | White (#fff)
+   ============================================ */
+
+/* ---------- RESET & BASE ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1e1e1e;
+    background-color: #f8fafc;
+    line-height: 1.7;
+}
+
+/* ---------- CONTAINER (centers your content) ---------- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* ---------- TYPOGRAPHY ---------- */
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #0f1a2f;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #d4a843;
+    margin: 0.5rem auto 1.5rem;
+    border-radius: 2px;
+}
+
+h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #0f1a2f;
+}
+
+p {
+    font-size: 1.05rem;
+    color: #334155;
+    max-width: 700px;
+    margin: 0 auto 1rem;
+}
+
+/* ---------- HIGHLIGHT & ACCENTS ---------- */
+.highlight {
+    color: #d4a843;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+    display: inline-block;
+    background: #d4a843;
+    color: #0f1a2f;
+    padding: 0.9rem 2.8rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: transparent;
+    border-color: #d4a843;
+    color: #d4a843;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(212, 168, 67, 0.25);
+}
+
+/* ---------- HEADER / NAVIGATION ---------- */
+header {
+    background: #0f1a2f;
+    padding: 1rem 2rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(15, 26, 47, 0.15);
+}
+
+nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.logo span {
+    color: #d4a843;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #d4a843;
+    bottom: -4px;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* ---------- MOBILE HAMBURGER (hidden on desktop) ---------- */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.hamburger span {
+    width: 28px;
+    height: 2.5px;
+    background: #ffffff;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* ---------- HERO SECTION ---------- */
+#hero {
+    background: #0f1a2f;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 8rem 2rem 5rem;
+    background-image: radial-gradient(circle at 20% 30%, rgba(212, 168, 67, 0.06) 0%, transparent 60%);
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-content .tagline {
+    font-size: 1.5rem;
+    color: #94a3b8;
+    font-weight: 300;
+    max-width: 700px;
+    margin: 0.5rem auto 0.5rem;
+}
+
+.hero-content .sub-text {
+    font-size: 1.1rem;
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+/* ---------- SECTIONS (shared) ---------- */
+section {
+    padding: 5rem 0;
+}
+
+#about {
+    background: #ffffff;
+}
+
+#experience {
+    background: #f8fafc;
+}
+
+#projects {
+    background: #ffffff;
+}
+
+#testimonials {
+    background: #f8fafc;
+}
+
+#skills {
+    background: #ffffff;
+}
+
+#contact {
+    background: #0f1a2f;
+}
+
+/* ---------- ABOUT SECTION ---------- */
+#about p {
+    text-align: center;
+    font-size: 1.15rem;
+    max-width: 780px;
+}
+
+/* ---------- EXPERIENCE SECTION ---------- */
+.exp-card {
+    background: #ffffff;
+    padding: 1.8rem 2.2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    border-left: 5px solid #d4a843;
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.exp-card:hover {
+    box-shadow: 0 6px 30px rgba(15, 26, 47, 0.08);
+    transform: translateX(4px);
+}
+
+.exp-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.exp-header h3 {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.company {
+    font-weight: 600;
+    color: #d4a843;
+    font-size: 1rem;
+}
+
+.date {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 500;
+    margin-left: auto;
+}
+
+.exp-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 0;
+}
+
+.exp-card ul li {
+    padding: 0.3rem 0 0.3rem 1.5rem;
+    position: relative;
+    color: #334155;
+    font-size: 1rem;
+}
+
+.exp-card ul li::before {
+    content: '▹';
+    position: absolute;
+    left: 0;
+    color: #d4a843;
+    font-weight: 700;
+}
+
+/* ---------- PROJECTS SECTION ---------- */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.project-card {
+    background: #f8fafc;
+    padding: 2rem;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border: 1px solid #e9edf2;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 40px rgba(15, 26, 47, 0.08);
+    border-color: #d4a843;
+}
+
+.project-card h3 {
+    margin-bottom: 0.25rem;
+    color: #0f1a2f;
+}
+
+.project-card p {
+    font-size: 0.95rem;
+    color: #475569;
+    margin: 0.5rem 0;
+    max-width: 100%;
+}
+
+.project-tag {
+    display: inline-block;
+    background: #e9edf2;
+    color: #0f1a2f;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.9rem;
+    border-radius: 20px;
+    margin: 0.25rem 0.25rem 0 0;
+    letter-spacing: 0.3px;
+}
+
+.project-tag:first-of-type {
+    margin-top: 0.5rem;
+}
+
+/* ---------- TESTIMONIALS SECTION ---------- */
+#testimonials blockquote {
+    font-size: 1.25rem;
+    font-style: italic;
+    color: #0f1a2f;
+    max-width: 750px;
+    margin: 1.5rem auto 0.3rem;
+    padding: 2rem 2.5rem;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    position: relative;
+}
+
+#testimonials blockquote::before {
+    content: '"';
+    font-size: 3.5rem;
+    color: #d4a843;
+    position: absolute;
+    top: -0.2rem;
+    left: 1rem;
+    opacity: 0.3;
+    font-family: Georgia, serif;
+}
+
+#testimonials cite {
+    display: block;
+    font-style: normal;
+    font-weight: 600;
+    color: #d4a843;
+    font-size: 1rem;
+    margin-top: 0.3rem;
+    text-align: center;
+}
+
+/* ---------- SKILLS SECTION ---------- */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem 1.2rem;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.skill-tag {
+    background: #0f1a2f;
+    color: #ffffff;
+    padding: 0.5rem 1.6rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.skill-tag:hover {
+    background: transparent;
+    color: #0f1a2f;
+    border-color: #0f1a2f;
+    transform: translateY(-2px);
+}
+
+/* ---------- CONTACT SECTION ---------- */
+#contact h2 {
+    color: #ffffff;
+}
+
+#contact h2::after {
+    background: #d4a843;
+}
+
+#contact p {
+    color: #cbd5e1;
+    max-width: 100%;
+    text-align: center;
+}
+
+#contact a {
+    color: #d4a843;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+#contact a:hover {
+    border-bottom-color: #d4a843;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background: #09111f;
+    color: #64748b;
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+}
+
+footer p {
+    color: #64748b;
+    margin: 0;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #0f1a2f;
+        padding: 1.5rem 2rem;
+        gap: 1rem;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-content .tagline {
+        font-size: 1.2rem;
+    }
+
+    h1 {
+        font-size: 2.6rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .exp-header {
+        flex-direction: column;
+        gap: 0.2rem;
+    }
+
+    .date {
+        margin-left: 0;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #testimonials blockquote {
+        padding: 1.5rem;
+        font-size: 1.1rem;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content .tagline {
+        font-size: 1rem;
+    }
+
+    .btn {
+        padding: 0.7rem 2rem;
+        font-size: 0.9rem;
+    }
+
+    section {
+        padding: 3rem 0;
+    }
+
+    .container {
+        padding: 0 1.2rem;
+    }
+
+    .exp-card {
+        padding: 1.2rem 1.5rem;
+    }
+
+    .skills-grid {
+        gap: 0.6rem;
+    }
+
+    .skill-tag {
+        font-size: 0.8rem;
+        padding: 0.4rem 1.2rem;
+    }
+}
